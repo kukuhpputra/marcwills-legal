@@ -1,5 +1,5 @@
 <!--
-HRVA v5.0.1 — November 30, 2026. Published text (marcwills-legal). Source: the 4.0.0 text plus
+HRVA v5.0.2 — November 30, 2026. Published text (marcwills-legal; first published as v5.0.1, relabelled v5.0.2 the same day, content unchanged). Source: the 4.0.0 text plus
 milestones/update501/legal_review_501.md (T1–T3; Claude Code in HRVA Linux, 2026-11-30).
 "Last updated" must equal kLegalConsentVersion in the app (2026-11-30).
 -->
@@ -7,7 +7,7 @@ milestones/update501/legal_review_501.md (T1–T3; Claude Code in HRVA Linux, 20
 # Terms and Conditions — MARCWILLS HRVA
 
 **Last updated:** November 30, 2026
-**Developer:** Kukuh Pambuka Putra · MARCWILLS HRVA v5.0.1 · **Effective:** November 30, 2026
+**Developer:** Kukuh Pambuka Putra · MARCWILLS HRVA v5.0.2 · **Effective:** November 30, 2026
 **Contact:** kukuh.pambuka@outlook.com
 
 ---
@@ -287,5 +287,5 @@ Email: kukuh.pambuka@outlook.com
 ---
 
 © 2026 Kukuh Pambuka Putra. All rights reserved.
-MARCWILLS HRVA v5.0.1 · Developed with AI coding assistance (Claude, Anthropic)
+MARCWILLS HRVA v5.0.2 · Developed with AI coding assistance (Claude, Anthropic)
 [Privacy Policy](privacy_policy) · [Medical Disclaimer](disclaimer)
